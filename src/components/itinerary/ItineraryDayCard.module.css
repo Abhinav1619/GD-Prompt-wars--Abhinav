@@ -1,0 +1,43 @@
+/* ItineraryDayCard Styles */
+.card { background: var(--color-bg-card); border: var(--border-card); border-radius: var(--radius-xl); overflow: hidden; transition: box-shadow var(--transition-base); }
+.card:hover { box-shadow: var(--shadow-glow-sm); }
+.header { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-5) var(--space-6); background: rgba(99,102,241,0.06); border-bottom: var(--border-subtle); }
+.dayBadge { background: var(--gradient-brand); color: #fff; font-size: var(--font-size-xs); font-weight: 700; padding: var(--space-1) var(--space-3); border-radius: var(--radius-full); white-space: nowrap; }
+.headerContent { flex: 1; min-width: 0; }
+.theme { font-size: var(--font-size-lg); font-weight: 700; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.date { font-size: var(--font-size-xs); color: var(--text-muted); }
+.headerActions { display: flex; align-items: center; gap: var(--space-3); white-space: nowrap; }
+.dayBudget { font-size: var(--font-size-sm); font-weight: 700; color: var(--color-accent-light); }
+.content { padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-6); }
+.timeline { list-style: none; display: flex; flex-direction: column; gap: 0; }
+.timelineItem { display: flex; gap: var(--space-4); }
+.timelineConnector { display: flex; flex-direction: column; align-items: center; width: 20px; flex-shrink: 0; padding-top: var(--space-1); }
+.timelineDot { width: 10px; height: 10px; border-radius: 50%; background: var(--color-primary); border: 2px solid var(--color-primary-light); flex-shrink: 0; }
+.timelineLine { flex: 1; width: 2px; background: rgba(99,102,241,0.2); margin: var(--space-1) 0; min-height: 20px; }
+.activityCard { flex: 1; background: var(--color-bg-glass); border: var(--border-subtle); border-radius: var(--radius-lg); padding: var(--space-4); margin-bottom: var(--space-3); }
+.activityHeader { display: flex; gap: var(--space-3); align-items: flex-start; margin-bottom: var(--space-2); }
+.activityIcon { font-size: 1.5rem; flex-shrink: 0; line-height: 1; }
+.activityMeta { flex: 1; min-width: 0; }
+.activityName { font-size: var(--font-size-base); font-weight: 600; color: var(--text-primary); display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2); }
+.activityDetails { display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--font-size-xs); color: var(--text-muted); margin-top: 4px; }
+.activityTime { color: var(--color-secondary-light); font-weight: 500; }
+.activityCost { color: var(--color-accent-light); font-weight: 600; }
+.activityDesc { font-size: var(--font-size-sm); color: var(--text-secondary); line-height: 1.6; margin-bottom: var(--space-3); }
+.tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+.accessibility { font-size: var(--font-size-xs); color: var(--text-muted); margin-top: var(--space-2); }
+.sectionTitle { font-size: var(--font-size-sm); font-weight: 700; color: var(--text-secondary); margin-bottom: var(--space-3); text-transform: uppercase; letter-spacing: 0.05em; }
+.accommodation { background: var(--color-bg-glass); border: var(--border-subtle); border-radius: var(--radius-lg); padding: var(--space-4); }
+.accomCard { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-4); }
+.accomInfo { display: flex; flex-direction: column; gap: 4px; }
+.accomName { font-size: var(--font-size-base); font-weight: 600; }
+.accomAddr { font-size: var(--font-size-xs); color: var(--text-muted); }
+.accomMeta { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; white-space: nowrap; }
+.accomPrice { font-size: var(--font-size-sm); font-weight: 700; color: var(--color-accent-light); }
+.tips { }
+.tipsList { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); }
+.tipsList li { font-size: var(--font-size-sm); color: var(--text-secondary); padding-left: var(--space-5); position: relative; }
+.tipsList li::before { content: "💡"; position: absolute; left: 0; }
+.replanSection { padding-top: var(--space-4); border-top: var(--border-subtle); }
+.replanForm { display: flex; flex-direction: column; gap: var(--space-3); }
+.replanActions { display: flex; gap: var(--space-3); }
+@media (max-width: 640px) { .header { flex-wrap: wrap; } .accomCard { flex-direction: column; } .accomMeta { align-items: flex-start; } }

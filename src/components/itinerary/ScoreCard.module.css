@@ -1,0 +1,27 @@
+/* ScoreCard Styles */
+.card { padding: var(--space-6); }
+.header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: var(--space-6); gap: var(--space-4); }
+.title { font-size: var(--font-size-xl); font-weight: 700; margin-bottom: var(--space-1); }
+.subtitle { font-size: var(--font-size-xs); color: var(--text-muted); }
+.overallBadge {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-width: 72px; height: 72px; background: rgba(99,102,241,0.15);
+  border: var(--border-brand); border-radius: var(--radius-lg); padding: var(--space-2);
+}
+.overallValue { font-size: var(--font-size-2xl); font-weight: 900; background: var(--gradient-text); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; }
+.overallLabel { font-size: var(--font-size-xs); font-weight: 600; margin-top: var(--space-1); }
+.scoreList { display: flex; flex-direction: column; gap: var(--space-4); }
+.scoreItem { display: flex; flex-direction: column; gap: var(--space-2); }
+.scoreItemHeader { display: flex; align-items: center; gap: var(--space-3); }
+.scoreIcon { font-size: 1.25rem; }
+.scoreItemMeta { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.scoreLabel { font-size: var(--font-size-sm); font-weight: 600; color: var(--text-primary); }
+.scoreDesc { font-size: var(--font-size-xs); color: var(--text-muted); }
+.scoreRow { display: flex; align-items: center; gap: var(--space-3); }
+.scoreBarBg { flex: 1; height: 6px; background: rgba(255,255,255,0.08); border-radius: var(--radius-full); overflow: hidden; }
+.scoreBarFill { height: 100%; border-radius: var(--radius-full); background: var(--gradient-brand); transition: width 1.2s cubic-bezier(0.34,1.56,0.64,1); }
+.score-excellent .scoreBarFill, .scoreBarFill.score-excellent { background: linear-gradient(90deg,#10b981,#34d399); }
+.score-great .scoreBarFill, .scoreBarFill.score-great { background: linear-gradient(90deg,#3b82f6,#60a5fa); }
+.score-good .scoreBarFill, .scoreBarFill.score-good { background: var(--gradient-brand); }
+.score-fair .scoreBarFill, .scoreBarFill.score-fair { background: linear-gradient(90deg,#d97706,#fbbf24); }
+.scoreValue { font-size: var(--font-size-sm); font-weight: 700; min-width: 32px; text-align: right; }

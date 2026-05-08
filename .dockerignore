@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.env.local
+.env*.local
+*.md
+.prettierrc
+.eslintrc.json
+vitest.config.ts
+src/__tests__
+travel-engine-temp
